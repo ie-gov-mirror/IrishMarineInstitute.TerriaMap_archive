@@ -15,130 +15,133 @@ function RelatedMaps(props) {
   return (
     <MenuPanel
       theme={dropdownTheme}
-      btnText="Related Maps"
+      btnText="Related Content"
       smallScreen={props.smallScreen}
       viewState={props.viewState}
-      btnTitle="See related maps"
+      btnTitle="See related content"
       showDropdownInCenter
     >
       <div className={classNames(PanelStyles.header)}>
-        <label className={PanelStyles.heading}>Related Maps</label>
+        <label className={PanelStyles.heading}>Related Content</label>
       </div>
 
-      <p>Clicking on a map below will open it in a separate window or tab.</p>
+      <p>Clicking on a link below will open it in a separate window or tab.</p>
 
       <div className={classNames(PanelStyles.section, Styles.section)}>
-        <a target="_blank" href="http://nationalmap.gov.au/renewables/">
+        <a target="_blank" href="https://www.marine.ie/Home/home">
           <img
             className={Styles.image}
-            src={require("../../wwwroot/images/aremi.jpg")}
-            alt="AREMI"
+            src={require("../../wwwroot/images/marine.png")}
+            alt="Marine Institute"
           />
         </a>
 
         <a
           target="_blank"
           className={Styles.link}
-          href="http://nationalmap.gov.au/renewables/"
+          href="https://www.marine.ie/Home/home"
         >
-          AREMI
+          Marine Institute
         </a>
 
         <p>
-          AREMI provides access to Australian spatial data relevant to the
-          Renewable Energy industry, sourced from Government, Industry and
-          Research.
+          The state agency responsible for marine research, technology
+          development, and innovation in Ireland
         </p>
       </div>
 
       <div className={classNames(PanelStyles.section, Styles.section)}>
-        <a target="_blank" href="http://nationalmap.gov.au/northernaustralia/">
+        <a target="_blank" href="http://data.marine.ie">
           <img
             className={Styles.image}
-            src={require("../../wwwroot/images/northernaustralia.jpg")}
-            alt="Northern Australia"
+            src={require("../../wwwroot/images/datacatalog.png")}
+            alt="Marine Institute Data Catalogue"
           />
         </a>
 
         <a
           target="_blank"
           className={Styles.link}
-          href="http://nationalmap.gov.au/northernaustralia/"
+          href="http://data.marine.ie/"
         >
-          Northern Australia
+          Marine Institute Data Catalogue
         </a>
 
         <p>
-          The Northern Australia NationalMap forms part of the Government's
-          commitment to developing northern Australia by providing easy access
-          to authoritative and other spatial data on northern Australia to
-          governments, business and the public. More information on the
-          Government's White Paper on Developing Northern Australia is available
-          here:{" "}
-          <a
-            target="_blank"
-            className={Styles.link}
-            href="https://northernaustralia.dpmc.gov.au"
-          >
-            https://northernaustralia.dpmc.gov.au
-          </a>
-          .
+          The concept of the European Maritime and Fisheries Fund and of
+          Ireland's Digital Ocean programme is to integrate marine data from
+          multiple sources and representing a large range of parameters. This
+          catalogue aims to support these programmes through providing a
+          comprehensive, single discovery portal for marine data collected,
+          created and curated by a number of organisations around Ireland.
         </p>
       </div>
 
       <div className={classNames(PanelStyles.section, Styles.section)}>
-        <a target="_blank" href="http://neiiviewer.nicta.com.au">
+        <a target="_blank" href="https://marineplan.ie/">
           <img
             className={Styles.image}
-            src={require("../../wwwroot/images/neii.jpg")}
-            alt="NEII Viewer"
+            src={require("../../wwwroot/images/marineplan.png")}
+            alt="MarinePlan.ie"
           />
         </a>
 
         <a
           target="_blank"
           className={Styles.link}
-          href="http://www.neii.gov.au/viewer/"
+          href="https://marineplan.ie/"
         >
-          NEII Viewer
+          MarinePlan.ie
         </a>
 
         <p>
-          The National Environmental Information Infrastructure (NEII) is an
-          information platform designed to improve discovery, access and re-use
-          of nationally significant environmental data. More information on the
-          NEII is available here:{" "}
-          <a
-            target="_blank"
-            className={Styles.link}
-            href="http://neii.gov.au/data-viewer"
-          >
-            neii.gov.au/data-viewer
-          </a>
-          .
+          This web map portal is Ireland’s first marine spatial planning portal.
+          It links planning within the Maritime area and the relevant policies
+          for each marine sector or activity listed in the National Marine
+          Planning Framework (NMPF). The web portal is an initiative of the
+          Government of Ireland.
         </p>
       </div>
 
       <div className={classNames(PanelStyles.section, Styles.section)}>
-        <a target="_blank" href="http://map.aurin.org.au">
+        <a target="_blank" href="http://isde.ie">
           <img
             className={Styles.image}
-            src={require("../../wwwroot/images/aurin-map.jpg")}
-            alt="AURIN Map"
+            src={require("../../wwwroot/images/ISDE.png")}
+            alt="ISDE"
           />
         </a>
 
-        <a
-          target="_blank"
-          className={Styles.link}
-          href="http://map.aurin.org.au"
-        >
-          AURIN Map
+        <a target="_blank" className={Styles.link} href="http://isde.ie">
+          ISDE
         </a>
 
         <p>
-          AURIN Map provides access to datasets on urban infrastructure for
-          urban researchers, policy and decision makers.
+          The Irish Spatial Data Exchange (ISDE) is the spatial data catalogue
+          and repository for the publication of descriptive metadata. ISDE
+          enables users to discover what spatial data exists, how to access that
+          data, its fitness for purpose, who/when and how the data was created,
+          its geographic extent, as well as licence conditions on rights of use.
+        </p>
+      </div>
+      <div className={classNames(PanelStyles.section, Styles.section)}>
+        <a target="_blank" href="https://infomar.ie">
+          <img
+            className={Styles.image}
+            src={require("../../wwwroot/images/infomar.png")}
+            alt="INFOMAR"
+          />
+        </a>
+
+        <a target="_blank" className={Styles.link} href="https://infomar.ie">
+          INFOMAR
+        </a>
+
+        <p>
+          INFOMAR is a DECC funded joint programme between the Geological Survey
+          Ireland and the Marine Institute, surveying our unmapped marine
+          territory and creating a range of integrated mapping products of the
+          physical, chemical and biological features of the seabed.
         </p>
       </div>
     </MenuPanel>
