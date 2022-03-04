@@ -7,6 +7,12 @@
     "googleAnalyticsOptions": null,
 	 "cesiumIonAccessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqdGkiOiI5ZDUyYzA5NS1jMDdjLTRiZGItYmU2OC1kNWE0NGUxY2ViMDQiLCJpZCI6NzQ4OTcsImlhdCI6MTYzODIwMDQ5MX0.XzJ210uD5VJMFC6aVvQGfIlcq0iTENfJBJZPslwhwII",
 	 "bingMapsKey": "AoIOZ7rMi1ZVuDSOWANc0NodVNXu4KW00QtXHLwa9oWfSlveo3mzBeFf3IEA0D1W",
+        "brandBarElements": [
+            "",
+            "<a target=\"_blank\" href=\"http://www.earthdata.ch\"><img src=\"images/earthdata_logo.png\" height=\"52\" title=\"Version: {{version}}\" /></a>",
+            ""
+        ],
+    "displayOneBrand": 1,
 	"tabbedCatalog": true,
     // Log ConsoleAnalytics events to console
     // logToConsole: true,
@@ -27,7 +33,7 @@
     // Pop-up disclaimer that will be shown at the start
     // The text of the disclaimer is in lib/Views/GlobalDisclaimer.html
     "globalDisclaimer": {
-        "confirmationRequired": false,
+        "confirmationRequired": true,
          "buttonTitle": "I agree",
          "title": "Disclaimer",
     //     // If the current browser location is not prod, or is dev, then show a "not the real site" warning.
@@ -48,11 +54,11 @@
     // See comments in lib/Views/global.scss for further information about customising colors, logos, fonts etc.
     "brandBarElements": [
       "",
-      "<a target=\"_blank\" href=\"https://terria.io\"><img src=\"images/terria_logo.png\" height=\"52\" title=\"Version: {{version}}\" /></a>",
+      "<a target=\"_blank\" href=\"http://atlas.marine.ie\"><img src=\"images/mi_transparent.png\" height=\"60\" title=\"Version: {{version}}\" /></a>",
       ""
     ],
     // Shown when things go wrong.
-    "supportEmail": "kellie.heney@marine.ie",
+    "supportEmail": "datarequests@marine.ie",
     // You probably shouldn't change this.
     "proj4ServiceBaseUrl": "proj4def/",
     // Or this
@@ -242,7 +248,7 @@
     //       "title": "Getting started with the map",
     //       "itemName": "gettingstarted",
     //       "paneMode": "videoAndContent",
-    //       "markdownText": "# Getting started with the map\n\nIf you're new to the map or using spatial data, our Getting Started video quickly covers the basic functionality you'll need to use to add and interrogate data sets.\n\nIf you don't have time to watch the video, we suggest exploring the following areas:\n\n1. Search for a location to quickly find an area of interest\n2. Use 'Explore map data' to view the catalogue of available data sets and add them to the map\n3. Interact with the data layer, including opacity and toggling on and off on the left in your workbench\n4. Click on the data on the map to view more detailed data, including the raw data\n5. Change your basemap using options in 'Map Settings' to help make some data sets more visible\n6. Zoom and change your view, including tilting the view angle using the controls on the right-hand side of the screen",
+    //       "markdownText": "# Getting started with the map\n\nIf you're new to the map or using spatial data, our Getting Started video quickly covers the basic functionality you'll need to use to add and interrogate data sets.\n\nIf you don't have time to watch the video, we suggest exploring the following areas:\n\n1. Search for a location to quickly find an area of interest\n2. Use 'Explore map data!!!!!!' to view the catalogue of available data sets and add them to the map\n3. Interact with the data layer, including opacity and toggling on and off on the left in your workbench\n4. Click on the data on the map to view more detailed data, including the raw data\n5. Change your basemap using options in 'Map Settings' to help make some data sets more visible\n6. Zoom and change your view, including tilting the view angle using the controls on the right-hand side of the screen",
     //       "icon": "video",
     //       "videoUrl": "https://www.youtube-nocookie.com/embed/FjSxaviSLhc",
     //       "placeholderImage": "https://img.youtube.com/vi/FjSxaviSLhc/maxresdefault.jpg"
@@ -264,7 +270,7 @@
     //                   },
     //                   {
     //                       "title": "Add the satellite imagery to the map",
-    //                       "markdownDescription": "- Open the data catalogue using \"Explore map data\" button\n- Navigate through datasets to select your satellite option: Landsat or Sentinel, and daily or composite images. This can depend on resolution of the image you need (10m or 25m) and whether you want daily, 16 day composite, or annual average images\n - Select \"Add to the map\" to view the satellite imagery"
+    //                       "markdownDescription": "- Open the data catalogue using \"Explore map data!!!!!!\" button\n- Navigate through datasets to select your satellite option: Landsat or Sentinel, and daily or composite images. This can depend on resolution of the image you need (10m or 25m) and whether you want daily, 16 day composite, or annual average images\n - Select \"Add to the map\" to view the satellite imagery"
     //                   },
     //                   {
     //                       "title": "Filter images to find satellite imagery",

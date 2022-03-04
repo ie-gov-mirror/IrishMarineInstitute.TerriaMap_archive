@@ -159,8 +159,7 @@
 	{
   "type": "esri-mapServer",
   "name": "all at once",
-  "url": "https://atlas.marine.ie/arcgis/rest/services/03_Biodiversity/MapServer/",
-  "layers": "3,1,2,0,4,5,6,7,8"
+  "url": "https://atlas.marine.ie/arcgis/rest/services/03_Biodiversity/MapServer/"
 },
     {
       "url": "https://webservices.npws.ie/arcgis/rest/services/NPWS/NPWSDesignatedAreas/MapServer/0",
@@ -254,17 +253,17 @@
             "cartodb-basemaps-d"
           ]
         },
-        "image": "https://raw.githubusercontent.com/TerriaJS/saas-catalogs-public/main/misc/basemaps/icons/voyager-aus.png"
+        "image": "images/basemaps/voyager.png"
       },
       {
         "item": {
           "id": "basemap-ocean",
           "type": "esri-mapServer",
           "name": "World Ocean Base",
-          "url": "https://services.arcgisonline.com/ArcGIS/rest/services/Ocean/World_Ocean_Base/MapServer",
+          "url": "https://services.arcgisonline.com/arcgis/rest/services/Ocean/World_Ocean_Base/MapServer",
           "opacity": 1
         },
-        "image": "https://www.arcgis.com/sharing/rest/content/items/1e126e7520f9466c9ca28b8f28b5e500/info/thumbnail/thumbnail1574706730697.jpeg"
+        "image": "images/basemaps/marine.png"
       }
     ]
   }
